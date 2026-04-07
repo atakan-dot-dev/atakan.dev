@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import type { GitHubRepo } from '@/lib/github';
-import { ArrowUpRight, Star, GitFork, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, Star, ExternalLink } from 'lucide-react';
 
 interface ProjectsProps {
   repos: GitHubRepo[];

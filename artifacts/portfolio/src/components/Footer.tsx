@@ -12,7 +12,7 @@ export function Footer() {
       
       <div className="flex items-center gap-6">
         <a 
-          href="https://linkedin.com/" 
+          href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE" 
           target="_blank" 
           rel="noopener noreferrer"
           className="font-mono text-sm text-secondary hover:text-accent transition-colors flex items-center gap-2"
