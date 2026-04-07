@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #030305;
+  --color-surface: #0a0a0c;
+  --color-surface-hover: #121217;
+  --color-border: #1a1a24;
+  
+  --color-primary: #f8fafc;
+  --color-secondary: #8b949e;
+  
+  --color-accent: #38bdf8;
+  --color-accent-dim: rgba(56, 189, 248, 0.1);
+  --color-accent-glow: rgba(56, 189, 248, 0.4);
+
+  --font-sans: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    background-color: var(--color-background);
+    color: var(--color-primary);
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-background);
+  }
+  
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}

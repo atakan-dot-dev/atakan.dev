@@ -16,6 +16,22 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Portfolio (`artifacts/portfolio`)
+- **Framework**: Next.js 15 (App Router), static export (`output: 'export'`)
+- **Styling**: Tailwind CSS v4 with `@tailwindcss/postcss`
+- **Animations**: Framer Motion
+- **Fonts**: Space Grotesk (sans), JetBrains Mono (mono) via next/font/google
+- **GitHub data**: Fetched at build time in `src/app/page.tsx` (server component)
+- **Static output**: `artifacts/portfolio/out/` (for GitHub Pages)
+- **Dev**: `pnpm --filter @workspace/portfolio run dev`
+- **Build**: `pnpm --filter @workspace/portfolio run build`
+
+**User-configurable values:**
+- GitHub username: `artifacts/portfolio/src/lib/github.ts` → `GITHUB_USERNAME`
+- LinkedIn URL: `artifacts/portfolio/src/components/Footer.tsx` → `href`
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
