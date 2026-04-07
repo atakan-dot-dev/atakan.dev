@@ -11,7 +11,8 @@ export interface GitHubRepo {
   updated_at: string;
 }
 
-const GITHUB_USERNAME = 'atakandel';
+// Set the GITHUB_USERNAME environment variable, or update this string directly
+const GITHUB_USERNAME = process.env.GITHUB_USERNAME || 'atakandel';
 
 export async function getGitHubRepos(): Promise<GitHubRepo[]> {
   const headers: HeadersInit = {
