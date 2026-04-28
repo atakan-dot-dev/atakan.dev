@@ -15,7 +15,7 @@ export function Navbar() {
         </a>
 
         <a
-          href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE"
+          href="https://www.linkedin.com/company/atakan/"
           target="_blank"
           rel="noopener noreferrer"
           className="font-mono text-xs text-secondary hover:text-accent transition-colors duration-300 flex items-center gap-2"
