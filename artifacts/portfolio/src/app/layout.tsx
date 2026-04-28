@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Space_Grotesk, JetBrains_Mono } from 'next/font/google';
+import { Navbar } from '@/components/Navbar';
 import './globals.css';
 
 const spaceGrotesk = Space_Grotesk({
@@ -36,6 +37,7 @@ export default function RootLayout({
     <html lang="en" className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}>
       <body className="bg-background text-primary min-h-screen">
         <div className="noise-overlay" />
+        <Navbar />
         {children}
       </body>
     </html>

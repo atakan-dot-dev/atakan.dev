@@ -28,7 +28,7 @@ export function Hero() {
   }, []);
 
   return (
-    <section className="min-h-[100dvh] w-full flex flex-col justify-center px-6 md:px-12 max-w-5xl mx-auto relative pt-20">
+    <section className="min-h-[100dvh] w-full flex flex-col justify-center px-6 md:px-12 max-w-5xl mx-auto relative">
       <motion.div 
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
