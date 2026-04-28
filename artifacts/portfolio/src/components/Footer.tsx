@@ -12,6 +12,20 @@ export function Footer() {
       </div>
       
       <div className="flex items-center gap-6">
+        <a
+          href="mailto:atakan@atakan.dev"
+          className="font-mono text-sm text-secondary hover:text-accent transition-colors"
+        >
+          Email
+        </a>
+        <a
+          href="https://github.com/atakandel"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-mono text-sm text-secondary hover:text-accent transition-colors"
+        >
+          GitHub
+        </a>
         <a 
           href="https://www.linkedin.com/company/atakan/" 
           target="_blank" 

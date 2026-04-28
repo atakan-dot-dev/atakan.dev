@@ -14,15 +14,25 @@ export function Navbar() {
           <LogoWide className="h-5 w-auto" />
         </a>
 
-        <a
-          href="https://www.linkedin.com/company/atakan/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="font-mono text-xs text-secondary hover:text-accent transition-colors duration-300 flex items-center gap-2"
-        >
-          <span className="w-1.5 h-1.5 bg-accent rounded-full animate-pulse" />
-          LinkedIn
-        </a>
+        <div className="flex items-center gap-4">
+          <a
+            href="https://github.com/atakandel"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-mono text-xs text-secondary hover:text-accent transition-colors duration-300"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/company/atakan/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-mono text-xs text-secondary hover:text-accent transition-colors duration-300 flex items-center gap-2"
+          >
+            <span className="w-1.5 h-1.5 bg-accent rounded-full animate-pulse" />
+            LinkedIn
+          </a>
+        </div>
       </nav>
     </header>
   );
