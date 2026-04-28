@@ -1,5 +1,7 @@
 # Deploying the Portfolio to GitHub Pages
 
+[![Deploy Portfolio to GitHub Pages](https://github.com/atakantunali/atakan.dev/actions/workflows/deploy.yml/badge.svg)](https://github.com/atakantunali/atakan.dev/actions/workflows/deploy.yml)
+
 This site is a static Next.js export that deploys to GitHub Pages via the `gh-pages` branch. The custom domain `atakan.dev` is configured automatically through a `CNAME` file included in every build.
 
 ---
