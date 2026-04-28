@@ -47,7 +47,29 @@ Back in **Settings** → **Pages**, enter `atakan.dev` in the **Custom domain** 
 
 ## Deploying
 
-Once the one-time setup is done, deploying is a single command run from the `artifacts/portfolio` directory (or via the workspace filter):
+### Automatic (recommended)
+
+After the one-time setup, every push to `main` triggers a GitHub Actions workflow (`.github/workflows/deploy.yml`) that:
+
+1. Installs dependencies with pnpm
+2. Runs `next build` → outputs the static site to `artifacts/portfolio/out/`
+3. Pushes the `out/` folder to the `gh-pages` branch using `peaceiris/actions-gh-pages`
+
+GitHub Pages picks up the new branch commit and publishes within ~1 minute. No local command needed.
+
+**Required repository secret:**
+
+Go to your GitHub repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**:
+
+| Secret name       | Value                                             |
+|-------------------|---------------------------------------------------|
+| `GITHUB_USERNAME` | Your GitHub username (e.g. `atakantunali`)        |
+
+`GITHUB_TOKEN` is provided automatically by GitHub Actions — no setup needed.
+
+### Manual (fallback)
+
+You can still deploy locally if needed:
 
 ```bash
 # From the repo root:
