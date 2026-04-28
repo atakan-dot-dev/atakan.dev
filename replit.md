@@ -28,9 +28,14 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **Dev**: `pnpm --filter @workspace/portfolio run dev`
 - **Build**: `pnpm --filter @workspace/portfolio run build`
 
+**Deploying to GitHub Pages:**
+- Run `pnpm --filter @workspace/portfolio run deploy` to build and push to the `gh-pages` branch
+- `CNAME` (`atakan.dev`) and `.nojekyll` are in `public/` and included in every build automatically
+- Full one-time setup guide: `DEPLOYMENT.md` at the repo root
+
 **User-configurable values:**
 - GitHub username: `artifacts/portfolio/src/lib/github.ts` → `GITHUB_USERNAME`
-- LinkedIn URL: `artifacts/portfolio/src/components/Footer.tsx` → `href`
+- LinkedIn URL: `artifacts/portfolio/src/components/Navbar.tsx` and `Footer.tsx` → `href`
 
 ## Key Commands
 
