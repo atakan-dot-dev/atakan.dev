@@ -1,6 +1,5 @@
 'use client';
 
-import { motion } from 'framer-motion';
 import { LogoMark } from './LogoMark';
 
 export function Footer() {
@@ -10,14 +9,8 @@ export function Footer() {
         <LogoMark className="h-5 w-auto text-accent" />
         <span>{new Date().getFullYear()} Atakan. All rights reserved.</span>
       </div>
-      
+
       <div className="flex items-center gap-6">
-        <a
-          href="mailto:atakan@atakan.dev"
-          className="font-mono text-sm text-secondary hover:text-accent transition-colors"
-        >
-          Email
-        </a>
         <a
           href="https://github.com/atakandel"
           target="_blank"
@@ -26,9 +19,9 @@ export function Footer() {
         >
           GitHub
         </a>
-        <a 
-          href="https://www.linkedin.com/company/atakan/" 
-          target="_blank" 
+        <a
+          href="https://www.linkedin.com/company/atakan/"
+          target="_blank"
           rel="noopener noreferrer"
           className="font-mono text-sm text-secondary hover:text-accent transition-colors flex items-center gap-2"
         >

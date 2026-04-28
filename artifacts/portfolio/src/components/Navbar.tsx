@@ -27,10 +27,15 @@ export function Navbar() {
             href="https://www.linkedin.com/company/atakan/"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono text-xs text-secondary hover:text-accent transition-colors duration-300 flex items-center gap-2"
+            className="font-mono text-xs text-secondary hover:text-accent transition-colors duration-300"
           >
-            <span className="w-1.5 h-1.5 bg-accent rounded-full animate-pulse" />
             LinkedIn
+          </a>
+          <a
+            href="#contact"
+            className="font-mono text-xs text-background bg-accent hover:bg-accent/80 transition-colors duration-300 px-3 py-1.5 rounded-md"
+          >
+            Contact
           </a>
         </div>
       </nav>
