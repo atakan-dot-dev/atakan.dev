@@ -5,6 +5,10 @@ dist
 tmp
 out-tsc
 *.tsbuildinfo
+
+# Next.js build artifacts
+.next/
+out/
 .expo
 .expo-shared
 
